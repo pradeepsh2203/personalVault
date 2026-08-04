@@ -667,4 +667,5 @@ This section involves multiple-choice questions where you have to select the **m
 ## Extra Materials (HFT specific)
 - https://learncpp.com/
 - https://academyflex.com/wp-content/uploads/2024/03/a-practical-guide-to-quantitative-finance-interviews.pdf
+- file:///home/dexter/Downloads/Timothy%20Falcon%20Crack%20-%20Heard%20on%20the%20Street,%20Quantitative%20Questions%20from%20Wall%20Street%20Job%20Interviews%20(2014,%20Timothy%20Crack)%20-%20libgen.lc.pdf
 - 
