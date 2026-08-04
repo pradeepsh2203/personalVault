@@ -663,3 +663,8 @@ This section involves multiple-choice questions where you have to select the **m
 - **VVIP** - [leetcode.com discuss — Amazon behavioral questions / leadership principles](https://leetcode.com/discuss/post/437082/amazon-behavioral-questions-leadership-p-kvhl/)
 - [tryexponent.com — how to nail Amazon's behavioral interview questions](https://www.tryexponent.com/blog/how-to-nail-amazons-behavioral-interview-questions)
 - [reddit.com/r/leetcode — need tips for behavioral part in Amazon SDE-1](https://www.reddit.com/r/leetcode/comments/1goesa7/need_tips_for_behavioral_part_in_amazon_sde_1/)
+
+## Extra Materials (HFT specific)
+- https://learncpp.com/
+- https://academyflex.com/wp-content/uploads/2024/03/a-practical-guide-to-quantitative-finance-interviews.pdf
+- 
