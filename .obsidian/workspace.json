@@ -79,12 +79,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Interview Preparation/Learning Material.md",
+                "file": "Interview Preparation/Interview Prep source.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Learning Material"
+              "title": "Interview Prep source"
             }
           }
         ],
@@ -261,10 +261,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "624b6cc956560cc2",
+  "active": "74d319bcb74b41d8",
   "lastOpenFiles": [
-    "Online confessions.md",
     "Interview Preparation/Learning Material.md",
+    "Interview Preparation/Interview Prep source.md",
+    "Online confessions.md",
     "Interview Preparation",
     "Ideas/Something that connects humans to themselves.md",
     "Ideas/ONDC.md",
@@ -300,7 +301,6 @@
     "computer network",
     "Spring/Lombock.md",
     "Spring/Spring Data JPA.md",
-    "Spring/Spring Configuration.md",
     "Ideas",
     "Spring"
   ]
