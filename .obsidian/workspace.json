@@ -4,77 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "d62cb3d08720590e",
+        "id": "a32fff730ce13400",
         "type": "tabs",
         "children": [
           {
-            "id": "1cec7088e5af0eae",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Ideas/RentIt.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "RentIt"
-            }
-          },
-          {
-            "id": "959800a84792c4aa",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "temp/Drawing 2024-07-14 17.37.49.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2024-07-14 17.37.49.excalidraw"
-            }
-          },
-          {
-            "id": "8da80cb8f57275d0",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.6.5"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.6.5"
-            }
-          },
-          {
-            "id": "da0ac15dc59dd53e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Ideas/Something that connects humans to themselves.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Something that connects humans to themselves"
-            }
-          },
-          {
-            "id": "48802bbb00e18d75",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Online confessions.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Online confessions"
-            }
-          },
-          {
-            "id": "74d319bcb74b41d8",
+            "id": "5c56ac1415a4458d",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -87,8 +21,7 @@
               "title": "Interview Prep source"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "vertical"
@@ -261,11 +194,16 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "74d319bcb74b41d8",
+  "active": "5c56ac1415a4458d",
   "lastOpenFiles": [
-    "Interview Preparation/Learning Material.md",
-    "Interview Preparation/Interview Prep source.md",
+    "2024-03-22.md",
+    "IP Address.md",
     "Online confessions.md",
+    "Pasted image 20231218152645.png",
+    "Pasted image 20240210235540.png",
+    "Solid Principle of OOP.md",
+    "Interview Preparation/Interview Prep source.md",
+    "Interview Preparation/Learning Material.md",
     "Interview Preparation",
     "Ideas/Something that connects humans to themselves.md",
     "Ideas/ONDC.md",
@@ -287,9 +225,6 @@
     "Excalidraw/Drawing 2024-03-22 01.03.22.excalidraw.md",
     "4913",
     "Untitled.canvas",
-    "2024-03-22.md",
-    "Pasted image 20240210235540.png",
-    "Pasted image 20231218152645.png",
     "Reinforcement learning/Section 3-Q learning",
     "Reinforcement learning",
     "Excalidraw/Untitled.md",
@@ -299,8 +234,6 @@
     "Excalidraw/ARP_lookup.excalidraw.md",
     "computer network/ARP (Address Resolution Protocol).md",
     "computer network",
-    "Spring/Lombock.md",
-    "Spring/Spring Data JPA.md",
     "Ideas",
     "Spring"
   ]
