@@ -24,3 +24,4 @@ void functionName(int  /* count*/ ) {}. Unnamed params are used in ++ and -- ope
 
 
 ## 2.5 Local scope...
+Variables defined  inside braces dies inside braces.
