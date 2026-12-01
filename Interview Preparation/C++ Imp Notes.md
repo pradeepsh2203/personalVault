@@ -19,4 +19,8 @@ main function implicitly returns 0;
 Basic stuff...
 
 ## 2.4 Function Paramters and arguments
-Unnamed params, In C++ you can omit the name of parameters which are not used in the function  (also called as unrefrenced params)
+Unnamed params, In C++ you can omit the name of parameters which are not used in the function  (also called as unrefrenced params) the function defintion in that case would look like below.
+void functionName(int  /* count*/ ) {}. Unnamed params are used in ++ and -- operators to determine postfix or prefix....
+
+
+## 2.5 Local scope...
