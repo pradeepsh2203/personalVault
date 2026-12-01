@@ -31,3 +31,8 @@ Variables defined  inside braces dies inside braces.
 
 
 ## 2.7 Forward Declerations and Definition
+Some complier complies the code line by line in which case If function definition comes after the function call, The compiler will throw error . 2 ways to fix here define the function before the function call and the other way is:
+Forward decleration: In forward decleration you provide the method signature to the compiler beforehand and later provide the definition. The method signature look like below
+returnType functionName(int param1, int param2); here paramName is optional but suggested.
+
+Forgetting to provide body for a declared function will call linking issue..
