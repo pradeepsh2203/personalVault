@@ -25,4 +25,9 @@ void functionName(int  /* count*/ ) {}. Unnamed params are used in ++ and -- ope
 
 ## 2.5 Local scope...
 Variables defined  inside braces dies inside braces.
-- Lifetime is runtime property and scope is compile time property. A variable defined in a function dies when the function call completes. Local variables got local scope, Global ones got global...
+- Lifetime is runtime property and scope is compile time property. A variable defined in a function dies when the function call completes. Local variables got local scope, Global ones got global... 
+- Local variables are defined just before it's first use.
+- Temporary object -> output of functions that are not stored in a variable is stored in temporary object. It does not have a name or scope.
+
+
+## 2.7 Forward Declerations and Definition
