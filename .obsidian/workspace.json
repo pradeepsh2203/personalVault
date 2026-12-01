@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Interview Preparation/Interview Prep source.md",
+                "file": "Interview Preparation/C++ Imp Notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Interview Prep source"
+              "title": "C++ Imp Notes"
             }
           }
         ]
@@ -196,13 +196,14 @@
   },
   "active": "5c56ac1415a4458d",
   "lastOpenFiles": [
+    "Interview Preparation/Interview Prep source.md",
+    "Interview Preparation/C++ Imp Notes.md",
     "2024-03-22.md",
     "IP Address.md",
     "Online confessions.md",
     "Pasted image 20231218152645.png",
     "Pasted image 20240210235540.png",
     "Solid Principle of OOP.md",
-    "Interview Preparation/Interview Prep source.md",
     "Interview Preparation/Learning Material.md",
     "Interview Preparation",
     "Ideas/Something that connects humans to themselves.md",
@@ -232,7 +233,6 @@
     "Spring/Spring External properties.md",
     "computer network/Computer Networks.md",
     "Excalidraw/ARP_lookup.excalidraw.md",
-    "computer network/ARP (Address Resolution Protocol).md",
     "computer network",
     "Ideas",
     "Spring"

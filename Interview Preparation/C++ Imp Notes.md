@@ -1,0 +1,15 @@
+Saving imp notes to remember in C++ interview prep......
+
+
+
+### Function Return Value....
+- Mostly just basic stuff that the return value of a function is declared like : 
+	  return funcName(parameter1, parameter2, ...)
+- The function returns a value to the caller back which is copied by the caller and the controll is returned back to the caller.
+
+
+** C++ standard does not allow other functions to call main() but C does so some C++ compiler can support this...
+** global  variables are initialised before the main function is called thus if there is any function calls during global variables initialisation it would be called before main..
+
+** Return value of main implies status code : 0 -> Good Job everything worked...
+other status codes EXIT_SUCCESS and EXIT_FAILURE
