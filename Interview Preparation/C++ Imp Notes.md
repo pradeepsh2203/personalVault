@@ -17,3 +17,6 @@ main function implicitly returns 0;
 
 ## 2.3 Void functions
 Basic stuff...
+
+## 2.4 Function Paramters and arguments
+Unnamed params, In C++ you can omit the name of parameters which are not used in the function  (also called as unrefrenced params)
