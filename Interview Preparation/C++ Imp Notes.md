@@ -16,3 +16,4 @@ other status codes EXIT_SUCCESS and EXIT_FAILURE
 main function implicitly returns 0;
 
 ## 2.3 Void functions
+Basic stuff...
