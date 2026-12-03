@@ -39,3 +39,4 @@ Forgetting to provide body for a declared function will call linking issue..
 
 
 ## 2.8 Multiple Code files....
+When working with multiple files you need forward declaration for the function defined in different file. Complier complies each file individually, thus the need for forward declaration. and Linker linkes the defi
