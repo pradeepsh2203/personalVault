@@ -36,3 +36,6 @@ Forward decleration: In forward decleration you provide the method signature to 
 returnType functionName(int param1, int param2); here paramName is optional but suggested.
 
 Forgetting to provide body for a declared function will call linking issue..
+
+
+## 2.8 Multiple Code files....
